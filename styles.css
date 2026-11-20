@@ -1,0 +1,191 @@
+* {
+    margin: 0;
+    padding: 0; 
+    box-sizing: border-box;
+}
+
+body {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #3D3A41;
+    display: flex;
+    justify-content: center;
+    font-family: "Iceland";
+}
+
+.container {
+    width: 90%;
+    height: fit-content;
+    text-align: center;
+}
+
+.header {
+    display: flex;
+    justify-content: center;
+}
+
+#logo {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;;
+}
+
+.titles {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* text: jill's games, click on any image... */
+.title, h3 {
+    color: #2BF952;
+    margin: 50px;
+}
+
+/* text: jill's games */
+.titles h1 {
+    font-size: 60px;
+    text-shadow: 1px 1px 1px black;
+}
+
+/* text: click on any image... */
+h3 {
+    font-size: 30px;
+    text-shadow: 1px 1px 1px black;
+}
+
+/* div for games */
+.games {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 50px;
+    gap: 70px;
+}
+
+.games h2 {
+    color: #2BF952;
+    margin: 20px;
+}
+
+#connect-four {
+    width: 500px;
+    border: 2px solid #2BF952;
+    border-radius: 10px;
+    transition: 1s;
+    cursor: pointer;
+}
+
+#connect-four:hover {
+    scale: 1.1;
+    transition: 1s;
+}
+
+#simon-says {
+    width: 500px;
+    border: 2px solid #2BF952;
+    border-radius: 10px;
+    transition: 1s;
+    cursor: pointer;
+}
+
+#simon-says:hover {
+    scale: 1.1;
+    transition: 1s;
+}
+
+#hangman {
+    width: 500px;
+    border: 2px solid #2BF952;
+    border-radius: 10px;
+    transition: 1s;
+    cursor: pointer;
+}
+
+#hangman:hover {
+    scale: 1.1;
+    transition: 1s;
+}
+
+
+#tic-tac-toe {
+    width: 500px;
+    border: 2px solid #2BF952;
+    border-radius: 10px;
+    transition: 1s;
+    cursor: pointer;
+}
+
+#tic-tac-toe:hover {
+    scale: 1.1;
+    transition: 1s;
+}
+
+#harry-potter {
+    width: 500px;
+    border: 2px solid #2BF952;
+    border-radius: 10px;
+    transition: 1s;
+    cursor: pointer;
+}
+
+#harry-potter:hover {
+    scale: 1.1;
+    transition: 1s;
+}
+
+#rock-paper-scissors {
+    width: 500px;
+    border: 2px solid #2BF952;
+    border-radius: 10px;
+    transition: 1s;
+    cursor: pointer;
+}
+
+#rock-paper-scissors:hover {
+    scale: 1.1;
+    transition: 1s;
+}
+
+#slot-machine {
+    width: 500px;
+    border: 2px solid #2BF952;
+    border-radius: 10px;
+    transition: 1s;
+    cursor: pointer;
+}
+
+#slot-machine:hover {
+    scale: 1.1;
+    transition: 1s;
+}
+
+#twilight {
+    width: 500px;
+    border: 2px solid #2BF952;
+    border-radius: 10px;
+    transition: 1s;
+    cursor: pointer;
+}
+
+#twilight:hover {
+    scale: 1.1;
+    transition: 1s;
+}
+
+#frogger {
+    width: 500px;
+    border: 2px solid #2BF952;
+    border-radius: 10px;
+    transition: 1s;
+    cursor: pointer;
+}
+
+#frogger:hover {
+    scale: 1.1;
+    transition: 1s;
+}
