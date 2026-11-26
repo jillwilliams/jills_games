@@ -13,6 +13,10 @@ body {
     font-family: "Iceland";
 }
 
+a {
+    text-decoration: none;
+}
+
 .container {
     width: 90%;
     height: fit-content;
@@ -25,8 +29,8 @@ body {
 }
 
 #logo {
-    width: 100px;
-    height: 100px;
+    width: 80px;
+    height: 80px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -43,13 +47,16 @@ body {
 /* text: jill's games, click on any image... */
 .title, h3 {
     color: #2BF952;
-    margin: 50px;
+    margin: 30px;
 }
 
 /* text: jill's games */
 .titles h1 {
     font-size: 60px;
     text-shadow: 1px 1px 1px black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 /* text: click on any image... */
@@ -81,6 +88,19 @@ h3 {
 }
 
 #connect-four:hover {
+    scale: 1.1;
+    transition: 1s;
+}
+
+#wordle {
+    width: 450px;
+    border: 2px solid #2BF952;
+    border-radius: 10px;
+    transition: 1s;
+    cursor: pointer;
+}
+
+#wordle:hover {
     scale: 1.1;
     transition: 1s;
 }
