@@ -131,6 +131,19 @@ h3 {
     transition: 1s;
 }
 
+#sudoku {
+    width: 500px;
+    border: 2px solid #2BF952;
+    border-radius: 10px;
+    transition: 1s;
+    cursor: pointer;
+}
+
+#sudoku:hover {
+    scale: 1.1;
+    transition: 1s;
+}
+
 #hangman {
     width: 500px;
     border: 2px solid #2BF952;
