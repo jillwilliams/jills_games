@@ -105,6 +105,19 @@ h3 {
     transition: 1s;
 }
 
+#bingo {
+    width: 450px;
+    border: 2px solid #2BF952;
+    border-radius: 10px;
+    transition: 1s;
+    cursor: pointer;
+}
+
+#bingo:hover {
+    scale: 1.1;
+    transition: 1s;
+}
+
 #simon-says {
     width: 500px;
     border: 2px solid #2BF952;
